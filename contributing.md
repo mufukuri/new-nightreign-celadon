@@ -190,4 +190,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*ELDEN RING NIGHTREIGN · Updated 2026-12-06 · Shared under the MIT License*
+*ELDEN RING NIGHTREIGN · Updated 2026-12-07 · Shared under the MIT License*
